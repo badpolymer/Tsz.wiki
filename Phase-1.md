@@ -14,6 +14,7 @@
     * possible video for each meaning
   * One tab for Cantonese<>Cantonese
     * classified by pronunciation, word class
+    * selection of different pronunciation romanization systems 
     * possible tags for each meaning such as outdated, some industry
     * examples of use for each meaning
     * pronunciation for each example
